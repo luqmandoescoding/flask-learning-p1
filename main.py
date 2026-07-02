@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello_world():
-    data = {"name": "Usman Zahid"}
+    data = {"message": "Luqman API server is running perfectly fine."}
 
     status_code = 200
     headers = {
